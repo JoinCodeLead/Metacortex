@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Metacortex — Más allá de la mente</title>
+  <meta name="description" content="Metacortex: desarrollamos realidades. IA Cognitiva, Realidad Extendida y Seguridad Avanzada.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Tipografías con estética tech -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="theme-green">
+  <!-- Lluvia de código (fondo) -->
+  <canvas id="matrixRain" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a href="#" class="brand">
+      <img src="assets/logo.png" alt="Metacortex Logo" class="brand-logo" />
+      <span class="brand-name">METACORTEX</span>
+    </a>
+    <nav class="nav">
+      <a href="#about">Quiénes somos</a>
+      <a href="#services">Servicios</a>
+      <a href="#demo">Demo</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+    <button id="themeToggle" class="btn btn-outline" aria-label="Cambiar tema">Cambiar tema</button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-inner">
+        <h1 class="glitch" data-text="Más allá de la mente">Más allá de la mente</h1>
+        <p class="subtitle">Desarrollamos realidades. Where code meets consciousness.</p>
+        <div class="cta-group">
+          <a href="#about" class="btn btn-primary">Explorar →</a>
+          <a href="#demo" class="btn btn-ghost">Probar demo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Quiénes somos</h2>
+        <p class="lead">
+          En <strong>Metacortex</strong> creamos software que redefine la realidad.
+          Nuestra misión: llevar a la humanidad más allá de sus límites digitales.
+        </p>
+        <div class="grid two">
+          <div class="card">
+            <h3>Visión</h3>
+            <p>Trascender las interfaces tradicionales para habilitar experiencias donde
+              la mente y el código se encuentran.</p>
+          </div>
+          <div class="card">
+            <h3>Tecnología</h3>
+            <p>Arquitecturas neuronales, gráficos en tiempo real y sistemas de seguridad
+              post-cuántica para proteger lo que aún no existe.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Servicios</h2>
+        <div class="grid three">
+          <div class="card hover-glow">
+            <h3>IA Cognitiva</h3>
+            <p>Sistemas que piensan como tú, pero más rápido.</p>
+            <ul class="bullets">
+              <li>Agentes autónomos</li>
+              <li>Modelos multimodales</li>
+              <li>Aprendizaje continuo</li>
+            </ul>
+          </div>
+          <div class="card hover-glow">
+            <h3>Realidad Extendida</h3>
+            <p>Fusionamos lo digital y lo físico.</p>
+            <ul class="bullets">
+              <li>Experiencias inmersivas</li>
+              <li>Gemas 3D interactivos</li>
+              <li>Digital twins</li>
+            </ul>
+          </div>
+          <div class="card hover-glow">
+            <h3>Seguridad Avanzada</h3>
+            <p>Protegemos lo que aún no existe.</p>
+            <ul class="bullets">
+              <li>Cero confianza (Zero-Trust)</li>
+              <li>Detección anómala</li>
+              <li>Criptografía poscuántica</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO INTERACTIVA -->
+    <section id="demo" class="section section-contrast">
+      <div class="container">
+        <h2 class="section-title">Demo interactiva</h2>
+        <p class="lead">Elige tu camino. Cambia la realidad del sitio:</p>
+
+        <div class="pill-row">
+          <button id="bluePill" class="pill pill-blue" aria-label="Píldora azul">
+            Píldora Azul
+          </button>
+          <button id="redPill" class="pill pill-red" aria-label="Píldora roja">
+            Píldora Roja
+          </button>
+        </div>
+
+        <div class="demo-panels">
+          <div class="panel">
+            <h3>Modo Azul</h3>
+            <p>Conserva la simulación. Interfaz limpia, controlada, estable.</p>
+          </div>
+          <div class="panel">
+            <h3>Modo Rojo</h3>
+            <p>Rompe la ilusión. Efectos de glitch y mayor intensidad visual.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO / CONSOLA -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contacto</h2>
+        <form id="consoleForm" class="console-form" autocomplete="off" novalidate>
+          <label class="console-line">
+            <span>&gt;&gt; Ingrese su nombre:</span>
+            <input type="text" name="name" required placeholder="Jane Doe" />
+          </label>
+          <label class="console-line">
+            <span>&gt;&gt; Ingrese su correo:</span>
+            <input type="email" name="email" required placeholder="jane@metacortex.io" />
+          </label>
+          <label class="console-line">
+            <span>&gt;&gt; Mensaje:</span>
+            <textarea name="message" rows="3" required placeholder="Quiero una demo privada."></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary console-submit">&gt;&gt; ENVIAR</button>
+          <pre id="consoleOutput" class="console-output" aria-live="polite"></pre>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Metacortex — Desarrollamos realidades.</span>
+      <a href="#home" class="to-top" aria-label="Volver arriba">↑</a>
+    </div>
+  </footer>
+
+  
+
+ <!-- Chatbot N8N -->
+<link href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css" rel="stylesheet" />
+<script type="module">
+	import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js';
+
+	createChat({
+        webhookUrl: 'http://localhost:5678/webhook/723b6e17-4bf2-4cda-afc3-3b684afcddd4/chat', //URL de la webhook de N8N que recibe los mensajes de la web
+        webhookConfig: {
+            method: 'POST',
+            headers: {}
+        },
+        target: '#n8n-chat',
+        mode: 'window',
+        chatInputKey: 'chatInput',
+        chatSessionKey: 'sessionId',
+        loadPreviousSession: true,
+        metadata: {},
+        showWelcomeScreen: false,
+        defaultLanguage: 'en',
+        initialMessages: [
+            '¡Cordial saludo! 👋',
+            'Es un gusto tenerte hoy a aqui'
+        ],
+        i18n: {
+            en: {
+                title: '¡Hola! 👋',
+                subtitle: "¡Bienvenido/a! Estamos disponibles las 24/7.",
+                footer: '',
+                getStarted: 'Nueva Conversación',
+                inputPlaceholder: 'Escribe tu pregunta...',
+            },
+        },
+        enableStreaming: false,
+    });
+</script>
+<style>
+    :root {
+	/* 🎨 Colores principales Metacortex */
+	--chat--color-primary: #00ff80; /* Verde neón */
+	--chat--color-primary-shade-50: #00e673;
+	--chat--color-primary-shade-100: #00cc66;
+
+	--chat--color-secondary: #00b359; /* Verde oscuro secundario */
+	--chat--color-secondary-shade-50: #00994d;
+
+	/* 🌑 Fondos y texto */
+	--chat--color-white: #ffffff;
+	--chat--color-light: #1a1a1a; /* Gris muy oscuro en lugar de blanco */
+	--chat--color-light-shade-50: #141414;
+	--chat--color-light-shade-100: #0d0d0d;
+
+	--chat--color-medium: #333333; 
+	--chat--color-dark: #000000; /* Fondo principal negro */
+	--chat--color-disabled: #555555;
+	--chat--color-typing: #00ff80; /* indicador de "escribiendo" en verde */
+
+	/* ⚙️ Espaciados y dimensiones */
+	--chat--spacing: 1rem;
+	--chat--border-radius: 0.5rem;
+	--chat--transition-duration: 0.2s;
+
+	--chat--window--width: 400px;
+	--chat--window--height: 600px;
+
+	/* 🖼️ Encabezado */
+	--chat--header-height: auto;
+	--chat--header--padding: var(--chat--spacing);
+	--chat--header--background: var(--chat--color-dark);
+	--chat--header--color: var(--chat--color-primary);
+	--chat--heading--font-size: 2em;
+	--chat--subtitle--font-size: inherit;
+	--chat--subtitle--line-height: 1.8;
+
+	/* 📝 Área de escritura */
+	--chat--textarea--height: 50px;
+
+	/* 💬 Mensajes */
+	--chat--message--font-size: 1rem;
+	--chat--message--padding: var(--chat--spacing);
+	--chat--message--border-radius: var(--chat--border-radius);
+	--chat--message-line-height: 1.8;
+	--chat--message--bot--background: #0d0d0d; /* fondo oscuro para mensajes del bot */
+	--chat--message--bot--color: #00ff80; /* verde brillante */
+	--chat--message--bot--border: 1px solid #00ff80;
+
+	--chat--message--user--background: var(--chat--color-primary);
+	--chat--message--user--color: var(--chat--color-dark);
+	--chat--message--user--border: none;
+
+	--chat--message--pre--background: rgba(0, 255, 128, 0.1);
+
+	/* 🔘 Botón toggle del chat */
+	--chat--toggle--background: var(--chat--color-primary);
+	--chat--toggle--hover--background: var(--chat--color-primary-shade-50);
+	--chat--toggle--active--background: var(--chat--color-primary-shade-100);
+	--chat--toggle--color: var(--chat--color-dark);
+	--chat--toggle--size: 64px;
+}
+</style>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
